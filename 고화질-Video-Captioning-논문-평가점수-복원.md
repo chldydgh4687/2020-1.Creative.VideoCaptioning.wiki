@@ -1,5 +1,6 @@
 ## 주의해야할 점 
-    - vgg16과는 입력과 출력 shape이 다르기 때문에 caffe에서는 prototxt로 학습하려는 shape이 기술되있는데 inceptionv4에 맞게 바꿔줘야한다. 
+    
+- vgg16과는 입력과 출력 shape이 다르기 때문에 caffe에서는 prototxt로 학습하려는 shape이 기술되있는데 inceptionv4에 맞게 바꿔줘야한다. 
 
 ## optimization Parameter condition
 
