@@ -1,3 +1,4 @@
+# 연구의 과정
 
 - 1주차 : Video Captioning 논문 조사 및 CNN 학습 및 점수 비교
     - [S2VT 논문 이해](https://github.com/chldydgh4687/2020-1.VideoCaptioning/wiki/%5B-S2VT-%5D-Sequence-to-Sequence-Video-to-Text)
