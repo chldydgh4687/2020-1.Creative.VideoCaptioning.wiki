@@ -15,7 +15,6 @@
 
 reference : https://github.com/vsubhashini/caption-eval , https://github.com/tylin/coco-caption
 
-- coco-caption 평가 코드 클론 생성. s2vt 프로젝트에 임포트
 - 코드분석
     - create_json 파이썬 파일을 이용하여 정답에 대한 문장들을 평가가 가능한 json 포맷팅으로 바꿔준다.
     - json 포맷팅에 대한 것을 run_evaluations.py를 이용하여 학습하고 테스트로 나온 예측 문장들이 있는 텍스트파일을 명령인수로 넣어준다.
