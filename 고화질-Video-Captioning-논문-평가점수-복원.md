@@ -15,11 +15,16 @@
 ## VGG16
 
 - 논문의 점수
+<img src="https://github.com/chldydgh4687/2020-1.VideoCaptioning/blob/master/pic/s2vt_paper_score.png" width="30%">
 
 - 복원 점수
+<img src="https://github.com/chldydgh4687/2020-1.VideoCaptioning/blob/master/pic/vgg_ext.png?" width="100%">
+
+
 
 ## InceptionV4
 
-- 논문의 점수
+<img src="https://github.com/chldydgh4687/2020-1.VideoCaptioning/blob/master/pic/inv4_paper_score.png?raw=true" width="30%">
 
 - 복원 점수
+<img src="https://github.com/chldydgh4687/2020-1.VideoCaptioning/blob/master/pic/inv4_ext.png?raw=true?" width="100%">
